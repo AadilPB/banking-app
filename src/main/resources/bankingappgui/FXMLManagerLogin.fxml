@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bankingappgui.controllers.FXMLManagerLoginController">
+   <children>
+      <TextField fx:id="managerUsername" layoutX="226.0" layoutY="156.0" />
+      <Text layoutX="163.0" layoutY="111.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Logging in as Manager">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </Text>
+      <Text layoutX="140.0" layoutY="173.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Username" />
+      <Text layoutX="142.0" layoutY="247.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Password" />
+      <Button fx:id="logIn" layoutX="274.0" layoutY="287.0" mnemonicParsing="false" onAction="#handleLogIn" text="Log In" />
+      <Label fx:id="loginStatus" contentDisplay="CENTER" layoutX="226.0" layoutY="270.0" prefHeight="17.0" prefWidth="220.0" textFill="#ee0202" />
+      <PasswordField fx:id="managerPassword" layoutX="225.0" layoutY="230.0" />
+      <Button fx:id="back" layoutX="279.0" layoutY="342.0" mnemonicParsing="false" onAction="#handleBack" text="Back" />
+   </children>
+</AnchorPane>
